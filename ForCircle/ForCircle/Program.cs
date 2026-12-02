@@ -38,6 +38,13 @@
                 }
                 Console.WriteLine();
             }
+
+            double pindala = Math.PI * Math.Pow(radius, 2);
+            double ümbermõõt = 2 * Math.PI * radius;
+
+            Console.WriteLine("-----------------");
+            Console.WriteLine("Pindala: ~" + Math.Round(pindala, 2));
+            Console.WriteLine("Ümbermõõt: ~" + Math.Round(ümbermõõt, 2));
         }
     }
 }
