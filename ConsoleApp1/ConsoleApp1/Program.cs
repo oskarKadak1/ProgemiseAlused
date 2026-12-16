@@ -5,11 +5,6 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Meetodi kutsumine");
-
-            //vaja teha meetod nimega ForLoop
-            //meetodi sees tehakse for loopiga kolm korda Tere tulemast
-            //Kasutaja saab valida if ja else kahe meetodi vahel
-
         StartHere:
             Console.WriteLine("Kirjuta, kas ForLoop või WhileLoop");
             string choice = Console.ReadLine();
@@ -34,9 +29,6 @@
                 Console.WriteLine("Tere tulemast for loop");
             }
         }
-
-        //Meetod nimega WhileLoop ja kolm korda ütleb
-        //, et Tere tulenast while loop
 
         static void WhileLoop()
         {
