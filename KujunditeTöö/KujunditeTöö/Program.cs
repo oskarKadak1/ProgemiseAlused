@@ -60,15 +60,50 @@
             Console.WriteLine("Valemid");
             // P = a+b+c
             // S = A^2 + 2ah
-            int ümbermõõt = a + b + c;
-            Console.WriteLine($"Ümbermõõt on {ümbermõõt}");
+            int PüramiidÜmbermõõt = a + b + c;
+            Console.WriteLine($"Ümbermõõt on {PüramiidÜmbermõõt}");
 
-            int täispindala = a * a + 2 * (a * b);
-            Console.WriteLine($"Täispindala on {täispindala}");
+            int PüramiidTäispindala = a * a + 2 * (a * b);
+            Console.WriteLine($"Täispindala on {PüramiidTäispindala}");
         }
         static void Ristkülik()
         {
+            Console.WriteLine("---------");
+            Console.WriteLine("Ristkülik");
 
+            Console.WriteLine("Sisesta ristküliku kahe külje mõõdud!");
+            Console.WriteLine("Pikkus");
+            double height = double.Parse(Console.ReadLine());
+            Console.WriteLine("Laius");
+            double width = double.Parse(Console.ReadLine());
+
+            for (int row = 1; row <= height; row++)
+            {
+                for (int column = 1; column <= width; column++)
+                {
+                    string mark;
+                    if (row == column || row + column <= +1)
+                    {
+                        mark = "* ";
+                    }
+                    else
+                    {
+                        mark = "* ";
+                    }
+                    Console.Write(mark);
+                }
+                Console.WriteLine();
+            }
+            Console.WriteLine("-------");
+            Console.WriteLine("Valemid");
+            // S = a * b
+            // P = 2 * (a + b)
+
+            double RistkülikPindala = height * width;
+            Console.WriteLine($"Ristküliku pindala on {RistkülikPindala}");
+
+            double RistkülikÜmbermõõt = 2 * (height + width);
+            Console.WriteLine($"Ristküliku ümbermõõt on {RistkülikÜmbermõõt}");
         }
         static void Ruut()
         {
