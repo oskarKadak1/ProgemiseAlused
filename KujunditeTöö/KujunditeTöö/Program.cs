@@ -73,13 +73,13 @@
 
             Console.WriteLine("Sisesta ristküliku kahe külje mõõdud!");
             Console.WriteLine("Pikkus");
-            double height = double.Parse(Console.ReadLine());
+            double Ristkülikheight = double.Parse(Console.ReadLine());
             Console.WriteLine("Laius");
-            double width = double.Parse(Console.ReadLine());
+            double Ristkülikwidth = double.Parse(Console.ReadLine());
 
-            for (int row = 1; row <= height; row++)
+            for (int row = 1; row <= Ristkülikheight; row++)
             {
-                for (int column = 1; column <= width; column++)
+                for (int column = 1; column <= Ristkülikwidth; column++)
                 {
                     string mark;
                     if (row == column || row + column <= +1)
@@ -99,19 +99,76 @@
             // S = a * b
             // P = 2 * (a + b)
 
-            double RistkülikPindala = height * width;
+            double RistkülikPindala = Ristkülikheight * Ristkülikwidth;
             Console.WriteLine($"Ristküliku pindala on {RistkülikPindala}");
 
-            double RistkülikÜmbermõõt = 2 * (height + width);
+            double RistkülikÜmbermõõt = 2 * (Ristkülikheight + Ristkülikwidth);
             Console.WriteLine($"Ristküliku ümbermõõt on {RistkülikÜmbermõõt}");
         }
         static void Ruut()
         {
+            Console.WriteLine("----");
+            Console.WriteLine("Ruut");
+
+            Console.WriteLine("Pikkus");
+            double RuuduKülg = double.Parse(Console.ReadLine());
+            Console.WriteLine("Laius");
+            double width = RuuduKülg;
+
+            for (int row = 1; row <= RuuduKülg; row++)
+            {
+                for (int column = 1; column <= width; column++)
+                {
+                    string mark;
+                    if (row == column || row + column <= +1)
+                    {
+                        mark = "* ";
+                    }
+                    else
+                    {
+                        mark = "* ";
+                    }
+                    Console.Write(mark);
+                }
+                Console.WriteLine();
+            }
+
+            Console.WriteLine("Valemid");
+            Console.WriteLine("-------");
+            // S = a * a
+            // P = 4 * a
+
+            double RuuduPindala = RuuduKülg * RuuduKülg;
+            Console.WriteLine($"Ruudu pindala on {RuuduPindala}");
+
+            double RuuduÜmbermõõt = 4 * RuuduKülg;
+            Console.WriteLine($"Ruudu ümbermõõt on {RuuduÜmbermõõt}");
 
         }
         static void Trapets()
         {
+            Console.WriteLine("-------");
+            Console.WriteLine("Trapetsi valemid");
 
+            Console.WriteLine("Sisesta Kõrgus");
+            double TrapetsKõrgus = double.Parse(Console.ReadLine());
+            Console.WriteLine("Sisesta alus 1");
+            double TrapetsAlus1 = double.Parse(Console.ReadLine());
+            Console.WriteLine("Sisesta alus 2");
+            double TrapetsAlus2 = double.Parse(Console.ReadLine());
+            Console.WriteLine("Sisesta külg 1");
+            double TrapetsKülg1 = double.Parse(Console.ReadLine());
+            Console.WriteLine("Sisesta Külg 2");
+            double TrapetsKülg2 = double.Parse(Console.ReadLine());
+
+            // S = ((alus1 + alus2) * kõrgus)
+            // P = a + b + c + d
+
+            double TrapetsiPindala = (TrapetsAlus1 * TrapetsAlus2) * TrapetsKõrgus;
+            Console.WriteLine($"Trapetsi pindala on {TrapetsiPindala}");
+
+            double TrapetsiÜmbermõõt = TrapetsAlus1 + TrapetsAlus2 + TrapetsKülg1 + TrapetsKülg2;
+            Console.WriteLine($"Trapetsi ümbermõõt on {TrapetsiÜmbermõõt}");
         }
     }
 }
