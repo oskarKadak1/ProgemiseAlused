@@ -20,15 +20,17 @@
                     {
                         line = sr.ReadLine();
 
-                        count++;
+                        ++count; //lisab ühe numbri juurde
                         //Length loeb tähemärkide arvu line muutujas
                         Console.WriteLine($"{count} {line} {line.Length}");
                     }
+                    sr.Close(); //Faili lugemise lõpetamine
                 }
             }
-            catch (Exception)
+            catch (Exception e)
             {
-
+                Console.WriteLine("Faili ei saa lugeda");
+                Console.WriteLine(e.Message);
                 throw;
             }
         }
