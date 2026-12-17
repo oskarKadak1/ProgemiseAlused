@@ -14,6 +14,9 @@ namespace FindWord
 
             string input = Console.ReadLine();
             //WordFinder meetod on vaja välja kutsuda
+            //kui meetodil on parameeter, siis see eeldab välja kutsumisel ka parameetrit
+            //milleks antud juhul on input
+            //lisaks sellel ootab ka sama andmetüübina
             WordFinder(input);
 
 
